@@ -1,36 +1,51 @@
-# 📜 Decodificador de Textos
+# Decodificador de Textos
 
-## 🌟 Sobre
+Página que "criptografa" e "descriptografa" mensagens trocando as vogais por códigos. Foi feita em agosto de 2024 como desafio do programa Oracle Next Education (Alura), para praticar HTML, CSS e manipulação do DOM com JavaScript.
 
-**Decodificador de Textos** é uma ferramenta rápida e eficiente para criptografar e descriptografar mensagens ou segredos. Desenvolvida para proteger informações sensíveis de forma simples e segura.
+**Demonstração:** https://decodificador-de-textos-sigma.vercel.app
 
-## 🚀 Funcionalidades
+## Como funciona
 
-- 🔒 **Criptografia**: Transforme textos legíveis em mensagens criptografadas, protegendo-as de acessos indesejados.
-- 🔑 **Descriptografia**: Converta mensagens criptografadas de volta ao seu formato original utilizando a chave correta.
-- 🎨 **Interface Amigável**: Design intuitivo e responsivo, facilitando a utilização da ferramenta em qualquer dispositivo.
+Cada vogal vira uma palavra, e a descriptografia faz o caminho inverso:
 
-## 🛠️ Clone o Repositório**
-   git clone https://github.com/KaikyBrener/decodificador-de-Textos
+| Letra | Vira |
+|---|---|
+| `e` | `enter` |
+| `i` | `imes` |
+| `a` | `ai` |
+| `o` | `ober` |
+| `u` | `ufat` |
 
-    Utilize a Ferramenta
+Exemplo: `gato` → `gaitober`.
 
-    Acesse a aplicação em seu navegador.
-    Insira o texto que deseja criptografar ou descriptografar.
-    Clique no botão correspondente para obter o resultado.
+O campo aceita só letras minúsculas sem acento: ao digitar, acentos e maiúsculas são convertidos e outros caracteres são removidos. O resultado pode ser copiado com um botão.
 
-## 🛠️ Tecnologias Utilizadas
+> É um exercício de lógica, não uma criptografia de verdade: qualquer pessoa que conheça a tabela desfaz a troca. Não use para proteger informação sensível.
 
-HTML: Estrutura da aplicação.
+## Tecnologias
 
-CSS: Estilização e design responsivo.
+HTML, CSS e JavaScript, sem bibliotecas. Publicado na Vercel.
 
-JavaScript: Lógica de criptografia e descriptografia.
+## Estrutura
 
-## 🤝 Contribuição
+```
+index.html          página
+Styless.css         estilos
+script.js           filtro do campo, criptografar, descriptografar e copiar
+assets/imagens/     logotipo e ilustrações
+```
 
-Contribuições são bem-vindas! Se você tem alguma ideia ou encontrou um bug, sinta-se à vontade para abrir uma issue ou enviar um pull request.
+## Como rodar
 
-### Desenvolvedor
+```bash
+git clone https://github.com/KaikyBrener/decodificador-de-Textos.git
+cd decodificador-de-Textos
+python3 -m http.server 8000
+# http://localhost:8000
+```
 
- <i> Kaiky Brener </i>
+As imagens usam caminhos a partir da raiz (`/assets/...`), por isso a página precisa ser servida na raiz do endereço, como acima ou na Vercel.
+
+## Estado atual
+
+Concluído. Projeto de estudo, sem manutenção planejada.
